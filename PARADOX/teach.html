@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+
+<style>
+body{
+    display:flex;
+    background:#f2f2f2;
+}
+#box-id{
+    width:220px;
+    background:#1e2a57;
+    color:white;
+    min-height:100vh;
+    padding:20px 0;
+}
+
+#card{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+#card img{
+    width:60px;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+#container{
+    list-style:none;
+}
+
+#container li{
+    padding:12px 20px;
+    cursor:pointer;
+}
+
+#container li.active{
+    background:#2f3d7a;
+}
+#container{
+    flex:1;
+    padding:30px;
+}
+
+#group{
+    margin-top: -3vh;
+    display: flex;
+    gap: 75vw;
+}
+
+#add{
+    margin-left: -1vw;
+    width: 5vw;
+    height: 5vh;
+    margin-top: 4vh;
+    background:#3378b8;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    cursor:pointer;
+    border-radius: 1vh;
+}
+
+#text{
+    padding:10px;
+    margin:20px 0;
+    font-size:20px;
+}
+.dash{
+    color: white;
+    text-decoration: none;
+}
+h1{
+    background: #FCFAFA;
+    margin-bottom:8px;
+}
+#logout{
+    margin-left: 81vw;
+}
+.rasm img{
+    width: 450px;
+    margin-top: 7vh;
+}
+.rasm{
+    text-align: center;
+    margin-left: -13vw;
+}
+#email{
+    color:gray;
+    margin-bottom:20px;
+}
+#qidrmoq{
+    font-size: 2vh;
+    margin-top: -5vh;
+    background: #FCFAFA;
+    width: 83.5vw;
+    height: 5vh;
+}
+</style>
+</head>
+<body>
+<div id="box-id">
+    <div id="card">
+        <img src="/Ellipse 6.png" alt="card">
+        <div>Udemy Inter. school</div>
+    </div>
+
+    <ul id="container">
+        <a href="dashboard.html">
+        <li class="dash">Dashboard</li></a>
+        <li class="active">Teachers</li>
+        <li>Students</li>
+        <li>Billing</li>
+        <li>Settings</li>
+        <li>Exams</li>
+        <li>Features</li>
+    </ul>
+</div>
+   
+<div id="container">
+     <a href="/add.html">
+       <button id="logout">log out</button></a>
+    <div id="group">
+        <div id="text">
+        <h4>Teachers</h4>
+    </div>
+    <a href="dashboard.html">
+            <button id="add">Add Teachers</button>
+        </a>
+    </div>
+      <input id="qidrmoq" type="text" placeholder="🔍 | Search for a student by name or email">
+    <div class="rasm">
+        <img src="/5f7f9adb52d5be34d11a4b35a9e01a88b3267700.png" alt="">
+         <h2>No Teachers at this time</h2>
+         <p>Teachers will appear here after they enroll in your school.  </p>
+    </div>
+
+</div>
+
+</body>
+</html>

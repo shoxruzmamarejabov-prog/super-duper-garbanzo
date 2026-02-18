@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  
+}
+
+body{
+    display:flex;
+    height:100vh;
+    background:#f5f6f8;
+}
+
+
+.Fanta{
+    width:250px;  
+    background:#1f2a60;
+    color:white;
+    padding:20px 0;
+}
+
+.profile{
+    text-align:center;
+    padding-bottom:20px;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+.profile img{
+    width:60px;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+.menu{
+    list-style:none;
+    margin-top:20px;
+}
+
+.menu li{
+    padding:15px 25px;
+   
+}
+
+.menu li:hover,
+.menu .active{
+    background:#2f3f90;
+}
+
+.main{
+    flex:1;
+    padding:30px 60px;
+    position:relative;
+}
+
+
+.top-banner{
+    text-align:center;
+    color:#666;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.header{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+}
+
+.logout-btn{
+    background:#4a90e2;
+    color:white;
+    padding:10px 18px;
+    border-radius:6px;
+    text-decoration:none;
+    font-size:14px;
+}
+
+
+.welcome{
+    text-align:center;
+    margin:40px 0;
+}
+
+.welcome h1{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.welcome p{
+    color:#777;
+}
+
+
+.cards{
+    max-width:700px;
+    margin:0 auto;
+}
+
+.card{
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom:20px;
+}
+
+.Cola{
+    width:40px;
+    height:40px;
+    background:#eef1ff;
+    border-radius:8px;
+}
+
+.card h3{
+    margin-bottom:5px;
+}
+
+.card p{
+    font-size:14px;
+    color:#777;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="Fanta">
+    <div class="profile">
+        <img src="/Ellipse 6.png">
+        <h3>Nurillo Suyunboyev</h3>
+    </div>
+
+    <ul class="menu">
+        <li class="active">Dashboard</li>
+       <li><a href="/add.html">Teachers</a></li>
+        <li>Students</li>
+        <li>Billing</li>
+        <li>Settings and profile</li>
+        <li>Exams</li>
+        <li>Features</li>
+    </ul>
+</div>
+
+
+<div class="main">
+
+    <div class="top-banner">
+        Learn how to launch faster — watch our webinar for tips from our experts and get a limited time offer.
+    </div>
+
+    <div class="header">
+        <a href="/next.html" class="logout-btn">Log out</a>
+    </div>
+
+    <div class="welcome">
+        <h1>Welcome to your dashboard, Udemy school</h1>
+        <p>Uyo/school/@teachable.com</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="Cola"></div>
+            <div>
+                <h3>Add other admins</h3>
+                <p>Create rich course content and coaching products for your students.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="Cola"></div>
+            <div>
+                <h3>Add classes</h3>
+                <p>Create rich course content and coaching products for your students.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="Cola"></div>
+            <div>
+                <h3>Add students</h3>
+                <p>Create rich course content and coaching products for your students.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
